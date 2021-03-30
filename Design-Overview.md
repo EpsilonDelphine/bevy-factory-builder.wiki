@@ -1,8 +1,165 @@
 # Themes
 
+## What is the world like?
+
+The game is set on a planet that is devoid of humans. It is implied that humans were once here, but caused a great catastrophe of their own making and either died off or were forced to leave. Remnants of human civilization still exist and can be found.
+
+## What are the player's goals?
+
+The player is an artificial intelligence in charge of designing and building a massive factory. The player is supported by autonomous robots, which perform tasks such as construction and logistics for the player. The player must discover resources and transform them into useful products to grow the factory and advance in technology.
+
+## What contrasting ideas are in play?
+
+* orderly automation | chaotic external world
+* seeking to surpass humans | following in the footsteps of humans
+* advancement of technology and construction | decay of a failed civilization
+* rapid expansion and growth | careful quality manufacturing
+
+## What narrative challenges does the player face?
+
+### Internal
+
+* Designating task priorities appropriately
+* Making processes robust, scalable, and sustainable
+* Designating research goals, science goals, and optimization goals
+
+### External
+
+* Exploring new terrain
+* Setting up supply chains and distribution
+
+## What are the common experiences or story beats?
+
+### Positive
+
+* You discover a new resource
+* You harvest and use a new resource
+* You set up a new outpost
+* You complete a processing chain
+* You research a new technology
+* You perfect a process optimization
+
+### Negative
+
+* A required resource is missing or in short supply
+* A cascading failure occurs
+* A supply chain has experienced a disruption
+* A part in a machine fails and must be replaced
+
+### Neutral
+
+* You uncover a new part of the map
+
+## What aesthetics or related works have inspired this game?
+
+* Idealizations of space travel, space exploration, space opera, science fiction set in the future
+* Factorio
+* Real-world chemical plants and industrial manufacturing
+
+## What emotional message are we trying to send?
+
+* Robust design and scalable design are key
+* Simple processes can combine in interesting ways to form vastly complex systems
+* The balance between speed/volume and quality is difficult to achieve
+
+## Constraints
+
+* No humans or humanoid characters
+* No player avatar characters
+* No brutal violence
+* Environmental storytelling only
+* Must be easily contrasted to other games in similar genres such as Factorio and Dwarf Fortress
+* No permanent loss of progress or permanent game end conditions
+
 # Mechanics
 
+## What are the basic elements of the game world?
+
+* Tiles are the basic unit of space. Tiles exist in three-dimensional space.
+* Resources are the basic forms of raw materials. They must be moved around, refined, and converted.
+* Robots are autonomous workers that are not directly controlled by the player. Robots carry out tasks that the player designates in order to build the factory. These tasks include construction, moving resources, and semi-automated manufacturing. Robots can move between tiles and can carry resources. Robots are versatile and can perform many tasks that machines can do, but not all of them. The player can create more robots to increase their productivity, but it is non-trivial to maintain a large workforce of robots.
+* Machines are stationary workers that can perform different processes. There are different types of machines for different processes. Machines are specialized. Each type of machine can usually only do one thing. Machines perform these processes more efficiently than robots because of specialization. The player can create more machines to increase their productivity. Building machines is easy if the necessary materials are available. Some machines occupy more than one tile.
+* Energy is a currency that represents the ability to operate machines and robots. Energy is produced by generators. Some generators (such as solar panels) produce energy without consuming any resources. Other generators (such as combustion generators or turbines) consume resources in order to produce energy.
+  * Robots have a battery that stores energy for them to use. If the battery runs low, they will try to recharge it as soon as they are not doing anything else. If the battery runs out completely, they will operate very slowly and inefficiently until it is recharged.
+  * Machines do not have a battery and consume energy continuously while they are operating. 
+
+## How can the player interact with the world?
+
+* Designation: The player designates areas to be cleared of obstacles and designates the placement of factory rooms and machines. Robots act upon these designations and are in charge of collecting necessary materials to carry out the tasks. The player can use a blueprint system for rapid construction of frequently-used systems.
+* Work Orders: The player can designate work orders to be carried out by robots. This involves the manufacture of a specific number of a particular product. The player can designate these orders as one-time, repeating, or to be activated when certain conditions are met (such as having above or below a certain number of the same or another product). Robots act upon work orders and will use specially designated machines to manufacture the desired products.
+* Task Prioritization: The player can view all active and pending tasks to be completed and raise or lower the priority of individual tasks. This is useful because the player has a limited number of robots available to carry out tasks and it is not easy to make more on-demand. Therefore, when looking to expand rapidly, some tasks will be more or less important than others. 
+* Task Grouping: Robots can be assigned to handle tasks in a specified area or from specified locations only. This is useful for the player to manage because it can be used to optimize the spatial locality of robots.
+
+## What is the core gameplay loop?
+
+* Explore to find a new resource or new area to build
+* Connect the new resource or area to the existing base
+* Automate extraction of the resource
+* Automate processing of the resource
+* Automate manufacturing with the resource
+* Spend resources to research new technologies or improve existing processes
+
+## What are this game's unique gameplay propositions?
+
+* Some manufactured products have quality attributes. Quality affects how well a product performs when it is in use. Low quality products may cause a machine or robot to perform below specification, or may be more likely to fail. High quality products may improve performance, or may be less likely to fail.
+* Some materials are interchangeable in recipes. Different materials have different properties, which affects where they are most useful and the quality of products made with them.
+* In addition to unlocking new technologies, the player can spend resources to optimize processes for higher volume, higher throughput, higher quality, or better reliability.
+* The player can spend resources to discover new applications of existing resources, or discover new resources that can be used.
+
 # Target Audience
+
+## What does the target audience enjoy?
+
+* Thoughtful complexity
+* Meaningful progression 
+* Respect for the player's time
+* Watching complex systems work, watching complex systems achieve a goal
+* Power fantasy of having created and run a complex system
+* Showing off creations and ideas
+* Solving problems and overcoming challenges by means other than violence
+
+## What unusual features does the target audience appreciate?
+
+* Linux builds
+* Mechanical transparency, details of processes and systems available if they are needed
+* Endless replayability
+* Fine-tuned settings
+* Modding
+* Cooperative play
+
+## What unpleasantness will the target audience tolerate?
+
+* High complexity and levels of complexity
+* Slow overall play to the eventual goal
+* Lack of competitive multiplayer
+* Lack of explicit narrative or story
+* Unrealistic graphics
+* The requirement that serious design skills are needed to play well
+* The requirement that mathematical skill is needed to play well
+* No clear win condition, or the win condition is very far off
+* Imperfect realism
+* Use of symbolic abstractions
+* Information density
+* Use of external guides or documentation to know what to expect or how to do certain things
+
+## What unpleasantness will the target audience reject?
+
+* Permanent loss of progress or permadeath
+* Lack of a clear direction or a clear path forward
+* Repetitive need for manual intervention
+* Optimal playstyles or builds
+* Unbalanced gameplay mechanics, exploits that trivialize the game, oversights that make progression impossible
+* Situations where the best way to make progress is to wait and do nothing for a very long time ("idle gameplay")
+* Crass humour, macho culture, stereotyped characters, gratuitous violence, sexualization, fetishization
+* Repetive story, tutorials that force early-game development along the same lines in every game
+* Manual work for longer than necessary in order to establish basic processes
+* Attention-demanding messaging
+
+## Uncertainties
+
+* How important is migration of save files across different versions of the game?
+* How important is first-class support for player-created content (e.g. mods) to the game?
+* How can the game be easily differentiated from other games in similar genres?
 
 # Related Work
 
@@ -20,7 +177,7 @@
 * Almost all "problems" in the game arise naturally out of the core gameplay loop ("I need plastic to make the next kind of science pack so I need to exploit a new resource and set up production", "I'm low on iron so I need more mining and smelting", "My research is too slow so I need to expand production").
 * Easy access to automation from almost the start of the game means very little waiting around for things to happen or handcrafting/hand-mining (at least in vanilla). Quality of life tools arrive when they are most likely to be relevant (in vanilla).
 * Handcrafting is very easy. The player can craft any hand-craftable item if the necessary raw materials are in their inventory. The game will calculate the crafting tree and craft the intermediates automatically.
-* The crafting time on items that the player does not need in large quantities right away (e.g. assembling machines) is very short, so the player will not feel bad about putting off automating these things for a while. On the other hand, the crafting time of things like science packs or advanced circuits is very long, so the player will want to automate these things right away (and doing so is always good). The player is forced to craft at least a few science packs by hand so that they can feel how long the crafting time takes and understand that there is a better way. Some items cannot be handcrafted at all (from basic processes like smelting iron ore up to oil refining).
+* The crafting time on items that the player does not need in large quantities right away (e.g. assembling machines) is very short, so the player will not feel bad about putting off automating these things for a while. On the other hand, the crafting time of things like science packs or advanced circuits is very long, so the player will want to automate these things right away (and doing so is always good). The player is forced to craft at least a few science packs by hand so that they can feel how long the crafting time takes and understand that there is a better way. This naturally guides gameplay. Some items cannot be handcrafted at all (from basic processes like smelting iron ore up to oil refining).
 
 ### What Doesn't Work
 
@@ -82,14 +239,14 @@
 
 ### What Doesn't Work
 
-* Static map with static resource deposits makes different playthroughs of this game look and feel the same.
+* Static map with static resource deposits makes different playthroughs of this game look and feel the same. There are things to discover in the world, but their locations are fixed and can be looked up. Many discoverable things have no in-game use (Mercer Spheres, Somersloops).
 * 3D first-person perspective makes it very difficult to keep track of a large factory. Machines do not indicate to the player what they are making (except maybe by looking at the output belt to see what's coming out).
 * No player logistics.
 * Player avatar has a movement speed and reach and is restricted by terrain and obstacles.
 * Long-distance transportation tools are available, but don't work well (trains cannot share tracks, road vehicles must be manually driven to teach them where to go and have no way of recovering from crashes/deadlocks). Most long-distance transportation reduces to kilometers of transport belts running across the map.
 * Although the map is very large, engine limitations restrict the ultimate size of a factory.
-* The production goals are constantly changing, which means that automation is not always meaningful. Some players handcraft their way through the early game even when automation exists and is easy to set up, because they know the goals will change after they are completed (so the gameplay goal becomes "make 50 iron sticks, hand them in, make 50 concrete, hand it in, etc."). Handcrafting is easy and trivial (select the recipe and hold down the crafting button).
-* The factory never has interesting problems to deal with. Resource patches are infinite (because the world is finite), so once every source of iron is being exploited, there is no more room to grow.
+* The production goals are constantly changing, which means that automation is not always meaningful. Some players handcraft their way through the early game even when automation exists and is easy to set up, because they know the goals will change after they are completed (so the gameplay goal becomes "make 50 iron sticks, hand them in, make 50 concrete, hand it in, etc." knowing that once the first bundle of iron sticks is handed in, they will not be requested again). Handcrafting is easy and trivial (select the recipe and hold down the crafting button).
+* The factory never has interesting problems to deal with. Resource patches are infinite (because the world is finite), so once every source of iron is being exploited, there is no more room to grow. The only limiting factors on the size of a base are electrical power and time.
 * Combat is uninteresting (hit the enemy with a stick until it disappears) and only a few basic enemy types are encountered. Enemies never come to the player or try to mess with the factory in any way. Resource deposits are usually guarded by a single feral hog, so players come to expect this and won't be surprised. Some enemies are visually scary (the game has an arachnophobia option to remove the 3D model of several spider-like enemies).
 
 ## Evil Genius
@@ -135,3 +292,4 @@
 * Clunky user interface necessitates third-party tools to integrate with the game and make common tasks easy (e.g. managing labours on a large number of dwarves).
 * The game does not make it obvious why certain things should be done or what might be important, until potentially it's too late (why do I want alcohol, why aren't my hunters/fishers bringing back food, why aren't my dwarves doing the jobs I want them to do)
 * The game does not make it obvious how to do certain things (there are enemies attacking my fortress, how do I fight them or make them go away?)
+* Permanent loss of progress and permanent game end conditions.
