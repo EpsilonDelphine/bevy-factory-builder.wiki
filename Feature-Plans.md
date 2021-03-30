@@ -17,6 +17,7 @@
 * The product should support saving and loading the game, to demonstrate how this can be done.
 * The code should be commented and documented where possible so that others can learn from it, understand it, and potentially reuse it.
 * The code should include appropriate automated tests to validate functionality of game systems.
+* The code should avoid overly clever or narrow optimizations if these would sacrifice readability or comprehensibility of the code as a learning example.
 
 ## Specific Features
 
@@ -47,6 +48,31 @@
 
 ### Power System
 
+* The player begins the game with a small amount of basic passive power already set up.
+* Solar panels produce power passively, but only a small amount. They may require periodic maintenance in order to avoid losing efficiency. Solar panels must be placed where they can see the sky (nothing opaque can be placed directly over top of them).
+* Wind turbines produce power passively, but only a small amount. They also require periodic maintenance. Wind turbines operate at maximum efficiency at high altitudes and where they have lots of free space in the same horizontal plane. Obstacles will block the wind and reduce efficiency.
+* Combustion generators burn solid or liquid fuels to produce power. In V1, the solid fuel of choice is coal. Combustion generators also require periodic maintenance in order to avoid losing efficiency.
+* Power distribution (TBD)
+* Backup batteries/capacitor banks (TBD)
+
+### Robots
+
+* Robots are autonomous entities that work with the player to accomplish goals.
+* The player cannot directly control their robots.
+* The player, and other elements of the factory, can create "tasks" that the robots will try to perform.
+* The player can designate tiles for excavation to create new buildable area and uncover resource deposits.
+* The player can designate the construction of machines, devices, conveyor belts, fluid pipes, etc. on tiles.
+  * Robots will gather the necessary materials for construction and bring them to the build site, then perform construction.
+  * If the necessary parts are not available, robots will gather raw materials and craft the parts automatically. Robots can only assemble basic parts. Parts for advanced machines must be manufactured by specialized production lines.
+* Robots perform logistic tasks to move items between providing and requesting storage containers.
+* Robots perform maintenance tasks to restore the productivity of long-running machines. 
+  * Maintenance tasks are created silently and automatically. The threshold at which maintenance is scheduled is customizable.
+  * Machines can also be scheduled for periodic preventative maintenance. 
+  * If a machine's efficiency drops below a certain threshold or stops working completely due to lack of maintenance, the player is informed via an alert.
+  * For basic machines, all that is involved in maintenance is a robot going over to the machine and spending a small amount of time. No resources are needed. 
+  * For advanced machines, performing maintenance may involve replacing parts. The old parts can be recycled in various ways.
+
+### Machines
 
 ### Graphics
 
