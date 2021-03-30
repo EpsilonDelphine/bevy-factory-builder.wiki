@@ -226,6 +226,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Opportunities for players to make interesting decisions, build complicated machines and watch them work, explore new systems.
 * Mods such as GregTech make better machines and technology available gradually, and new processes possible. Many mods focus on the processing and extraction of resources from ores as a key mechanic.
 * Mods such as GregTech introduce alternate processing chains for resources (many ores yield iron, nickel, copper, silver, gold as byproducts of different processing steps).
+  * The circuit progression mechanic in GregTech and Omnifactory explores an interesting design space, where the player must rely on expensive recipes to "bootstrap" the construction of machines that both provide an alternate, less expensive recipe and allow the construction of the next tier of circuit with a recipe that is also initially expensive.
 * Mods such as GregTech introduce interesting design challenges (the Cleanroom multiblock, for example, in which machines have to be built in a highly restricted space that the player cannot easily access once it is running).
 
 ### What Doesn't Work
@@ -254,6 +255,8 @@ The player is an artificial intelligence in charge of designing and building a m
 * A lot of things in modded Minecraft are the way they are because of engine limitations (for example, the capacity of a bucket).
 * Some mods (such as GregTech) have maintenance mechanics that require manual intervention by the player (this can be automated much later in the game, but it is expensive and non-trivial to do so).
 * In-game documentation is non-existent for many large mods.
+* The player is encouraged to build single factory machines that are very fast instead of building multiple factory machines that work in parallel.
+* Circuit progression has a fatal flaw: the expensive progression recipes for more advanced circuits become obsolete the first time they are crafted because they unlock the next tier of machines and recipes to enable cheaper manufacturing of the same tier of circuit.
 
 ## Satisfactory
 
