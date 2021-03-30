@@ -216,6 +216,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * On the one hand, recipes and materials in the vanilla game are often criticized as lacking complexity or depth. On the other hand, many mods (e.g. Bob's mods, Angel's mods, Pyanodon's mods) introduce a lot of complexity for the sake of complexity. Some processes are difficult to follow. Automating some intermediates is not useful except as a means to an end in a more complex production line (see also "micro-crafting"). Balancing the complexity of recipes with player progression is not often considered. Sometimes there is no clear path forward.
   * A particularly bad example of this (in my opinion) is in Pyanodon's mods, where the player must find and exploit every basic metal resource in the game (of which there are at least 10) before they are able to set up green science production, and where an extremely large number of intermediate products are necessary in order to automate the second tier of circuits, many of which are not immediately useful for anything else right away and several of which are only used in the production of that specific circuit.
 * Some throughput calculations are surprisingly hard to do, e.g. how quickly an inserter can supply items to an assembling machine or how quickly a train can be unloaded. Most problems are solved by placing more inserters or faster inserters until everything "just works".
+* Fluid mechanics are imprecise. Designs such as "pumping stations" are necessary to keep pressure in long-distance pipes. Putting a pump directly on a pipe is usually bad because of fluid pressure mechanics. Fluid pipes are known to cause lag in large factories and players try to avoid them in high-level play.
 
 ## Modded Minecraft (GregTech, Mekanism, IndustrialCraft, Omnifactory)
 
@@ -323,6 +324,8 @@ The player is an artificial intelligence in charge of designing and building a m
 * The game does not make it obvious why certain things should be done or what might be important, until potentially it's too late (why do I want alcohol, why aren't my hunters/fishers bringing back food, why aren't my dwarves doing the jobs I want them to do)
 * The game does not make it obvious how to do certain things (there are enemies attacking my fortress, how do I fight them or make them go away?)
 * Permanent loss of progress and permanent game end conditions.
+* The availability of important resources (wood, iron, coal) is unpredictable and not guaranteed in every location.
+* Some game mechanics (movement of fluids, temperature, large numbers of pets) are known to reduce game performance and players are encouraged to either not use these features or engage in workarounds to mitigate the performance drop.
 
 ## Atelier Series games
 
