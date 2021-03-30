@@ -10,59 +10,109 @@
 
 ### What Works
 
+* The game provides many tools for automation and quality-of-life:
+  * Blueprints
+  * Trains, automated rail schedules
+  * Construction and logistic robots
+* The engine is highly optimized and designed to simulate very large factories.
+* Procedurally generated maps make different playthroughs unique.
+* Science packs provide a natural resource sink and drive growth in the factory.
+* Almost all "problems" in the game arise naturally out of the core gameplay loop ("I need plastic to make the next kind of science pack so I need to exploit a new resource and set up production", "I'm low on iron so I need more mining and smelting", "My research is too slow so I need to expand production").
+* Easy access to automation from almost the start of the game means very little waiting around for things to happen or handcrafting/hand-mining (at least in vanilla). Quality of life tools arrive when they are most likely to be relevant (in vanilla).
+* Handcrafting is very easy. The player can craft any hand-craftable item if the necessary raw materials are in their inventory. The game will calculate the crafting tree and craft the intermediates automatically.
+* The crafting time on items that the player does not need in large quantities right away (e.g. assembling machines) is very short, so the player will not feel bad about putting off automating these things for a while. On the other hand, the crafting time of things like science packs or advanced circuits is very long, so the player will want to automate these things right away (and doing so is always good). The player is forced to craft at least a few science packs by hand so that they can feel how long the crafting time takes and understand that there is a better way. Some items cannot be handcrafted at all (from basic processes like smelting iron ore up to oil refining).
+
 ### What Doesn't Work
 
-* Lack of proper base building.
+* Lack of proper base building. The usable area is infinite, and you rarely have to do anything special to make it useful (cliff explosives/landfill being the rare exceptions, but often it is easier to build somewhere else). This also takes a potential challenge away of having to build things in a constrained area. (Combat addresses this somewhat, but it's not a perfect solution.)
 * No joy in discovering new things.
-* Combat is very one-sided against the player at the start of the game, and then becomes essentially a solved problem partway through the game with passive defences.
-* Many large overhaul mods (e.g. Pyanodon's mods) have an extremely slow and grindy early game before good automation tools become available to the player.
+* Combat is very one-sided against the player at the start of the game, and then becomes essentially a solved problem partway through the game with passive defences. Combat can potentially result in permanent loss of progress. Many players turn combat off because it is not an interesting part of gameplay.
+* Many large overhaul mods (e.g. Pyanodon's mods) have an extremely slow and grindy early game before good automation tools become available to the player. Quality of life tools are often gated behind hundreds of hours of gameplay because having them is considered "overpowered".
+* Base building can be slow because the player avatar has a movement speed and is restricted by terrain and obstacles. Construction robots and radars help with this somewhat, but building a base-wide roboport and radar network is not easily done. There are still some things that the player has to do by hand and in person (adjust combinators, rotate parts, change recipes in assembling machines).
+* Boring optimal strategies (logistic assemblers surrounded by beacons, optima created by productivity/speed module placement), few interesting decisions. A lot of endgame factories look the same, even when built by different players (city block design).
+* On the one hand, recipes and materials in the vanilla game are often criticized as lacking complexity or depth. On the other hand, many mods (e.g. Bob's mods, Angel's mods, Pyanodon's mods) introduce a lot of complexity for the sake of complexity. Some processes are difficult to follow. Automating some intermediates is not useful except as a means to an end in a more complex production line (see also "micro-crafting"). Balancing the complexity of recipes with player progression is not often considered. Sometimes there is no clear path forward.
+  * A particularly bad example of this (in my opinion) is in Pyanodon's mods, where the player must find and exploit every basic metal resource in the game (of which there are at least 10) before they are able to set up green science production, and where an extremely large number of intermediate products are necessary in order to automate the second tier of circuits, many of which are not immediately useful for anything else right away and several of which are only used in the production of that specific circuit.
 
 ## Modded Minecraft (GregTech, Mekanism, IndustrialCraft, Omnifactory)
 
 ### What Works
 
-* Base building is satisfying.
+* Base building is satisfying. Players that spend lots of time making bases look pretty will have things to show off to others and potentially make them curious about the game 
 * Exploration is satisfying
+* Most technology mods have a well-defined progression (e.g. Mekanism's tiered components and circuits, GregTech's voltage tiers and materials) and this guides gameplay.
+* Opportunities for players to make interesting decisions, build complicated machines and watch them work, explore new systems.
+* Mods such as GregTech make better machines and technology available gradually, and new processes possible. Many mods focus on the processing and extraction of resources from ores as a key mechanic.
+* Mods such as GregTech introduce alternate processing chains for resources (many ores yield iron, nickel, copper, silver, gold as byproducts of different processing steps).
+* Mods such as GregTech introduce interesting design challenges (the Cleanroom multiblock, for example, in which machines have to be built in a highly restricted space that the player cannot easily access once it is running).
 
 ### What Doesn't Work
 
 * Many large overhaul mods (e.g. GregTech) have an extremely slow and grindy early game before good automation tools become available to the player.
-* Base building is not really possible to automate. There are no blueprint tools.
+* Combat is not interesting and often extremely one-sided. Hostile mob encounters can result in permanent loss of progress.
+* In some mods (e.g. GregTech), making small mistakes can result in permanent loss of progress (incorrect voltages/amperages causing fires and machine explosions).
+* Knowledge of advanced engine mechanics is necessary to make things work (chunkloading).
+* Base building is not really possible to automate. There are no blueprint tools or automated construction tools.
 * Player logistics are generally very limited. Factories do not have many tools for satisfying player conditions such as "keep at least this many of a manufactured item in stock in my storage system".
 * Power generation mechanics tend to follow a boring optimal strategy (Numismatic Dynamos in Omnifactory)
 * Long-distance transportation solutions such as minecarts exist, but are rarely used in modded play because the player does not need to do this:
   * Mining by hand sometimes provides all the resources the player needs, obviating the need to build outposts and forward bases
   * There are other ways to get large quantities of resources automatically or semi-automatically (e.g. Omnifactory's microminers and Deep Mob Learning, which provide 99% of the resources needed by a base in a permanently renewable fashion as soon as they are available)
   * The player does not have the tools necessary to exploit these solutions, such as automated rail schedules or long-distance power transfer
-  * 
-* Redstone mechanics are not easy to build or maintain.
+  * The player has strictly better solutions, such as instant resource teleportation across any distance and between dimensions (Tesseract spam in 1.7.10)
+* Redstone contraptions are not easy to build or maintain.
+* "Magic blocks", i.e. powerful machines that do everything, are considered uninteresting. On the other hand, making a lot of different machines and moving resources around is not always easy.
 * Vanilla Minecraft does not play nicely with automation and large builds, significantly limiting the effective size of the player's base.
-* Some mods force exploration to get access to new features (e.g. effort expended to find ore veins to get access to necessary resources; 
+* Some mods force significant time investment to get access to new features (e.g. effort expended to find ore veins to get access to necessary resources; handcrafting and storage management before automation is available).
+* Handcrafting is clunky as the player has limited inventory space and no personal logistics. "Micro-crafting" is considered a flaw in some mods, where large quantities of many basic parts must be crafted individually (sometimes due to limitations of the crafting grid). Items cannot be crafted if any directly-required ingredient is not available.
+* There is not usually a resource sink requiring always-on automation. A lot of mid-game automation involves "on-demand" autocrafting, usually done with another mod such as Applied Energistics. As a consequence, early-game automation is often skipped in favour of rushing to get access to this mod as soon as possible because of the magnitude of the problems it solves.
+* Progression is often gated by having access to a resource. This can include finding the resource (e.g. going to the moon for titanium in GregTech: New Horizons) and processing the resource (e.g. building the Electric Blast Furnace to process aluminium in most GregTech variants). Alternate recipes sometimes exist, but they are not the norm.
+* Resource utilization is often not balanced between stages of the game.
+* Player avatar has a movement speed and reach, and is restricted by terrain and obstacles.
+* A lot of things in modded Minecraft are the way they are because of engine limitations (for example, the capacity of a bucket).
+* Some mods (such as GregTech) have maintenance mechanics that require manual intervention by the player (this can be automated much later in the game, but it is expensive and non-trivial to do so).
 
 ## Satisfactory
 
 ### What Works
 
+* The game is graphically advanced and the planet feels like a living, breathing world.
+* There are areas on the map that are hazardous to the player until they get access to technology to deal with these problems (e.g. toxic gas clouds that require a hazmat suit).
+* Alternative recipe options can be discovered and researched later in the game to get more value out of materials.
+
 ### What Doesn't Work
+
+* Static map with static resource deposits makes different playthroughs of this game look and feel the same.
+* 3D first-person perspective makes it very difficult to keep track of a large factory. Machines do not indicate to the player what they are making (except maybe by looking at the output belt to see what's coming out).
+* No player logistics.
+* Player avatar has a movement speed and reach and is restricted by terrain and obstacles.
+* Long-distance transportation tools are available, but don't work well (trains cannot share tracks, road vehicles must be manually driven to teach them where to go and have no way of recovering from crashes/deadlocks). Most long-distance transportation reduces to kilometers of transport belts running across the map.
+* Although the map is very large, engine limitations restrict the ultimate size of a factory.
+* The production goals are constantly changing, which means that automation is not always meaningful. Some players handcraft their way through the early game even when automation exists and is easy to set up, because they know the goals will change after they are completed (so the gameplay goal becomes "make 50 iron sticks, hand them in, make 50 concrete, hand it in, etc."). Handcrafting is easy and trivial (select the recipe and hold down the crafting button).
+* The factory never has interesting problems to deal with. Resource patches are infinite (because the world is finite), so once every source of iron is being exploited, there is no more room to grow.
+* Combat is uninteresting (hit the enemy with a stick until it disappears) and only a few basic enemy types are encountered. Enemies never come to the player or try to mess with the factory in any way. 
 
 ## Evil Genius
 
 ### What Works
 
-* Base building aspects are satisfying
+* Base building aspects are satisfying.
+* Players can build complex devices to trap enemy agents and deal with them automatically.
 
 ### What Doesn't Work
 
-* Research and missions are essentially just a time-gate (you can throw more minions at a mission to make it go faster, reduce heat, etc. but this is very imprecise) and are not satisfying to complete
-* Research and missions must be constantly micromanaged
+* Research and missions are essentially just a time-gate (you can throw more minions at a mission to make it go faster, reduce heat, etc. but this is very imprecise) and are not satisfying to complete.
+* Resource management is not an interesting problem to solve.
+* Research and missions must be constantly micromanaged.
+* Cannot directly control minions. Cannot prioritize tasks ("ignore the agent who just arrived, capture the agent about to get away").
 
 ## Dwarf Fortress
 
 ### What Works
 
 * Extremely high level of detail in the simulation is very satisfying.
-* Base building aspects are satisfying 
+* Base building aspects are satisfying. Exploration is interesting.
 * Procedural generation and lack of a fixed story make different playthroughs unique.
+* Caravans provide a sink for created goods and a way to get access to items or materials that are hard to produce. 
 
 ### What Doesn't Work
 
@@ -70,6 +120,7 @@
 * The game is simulation-first, and gameplay/fun factor suffers (in my opinion)
 * Extremely, infamously steep learning curve.
 * Lack of feedback provided to the player on important factors (e.g. dwarves in a bad mood, food stocks running out) makes micromanaging necessary for strong play.
-* Lack of
-* The game does not make it obvious why certain things should be done 
+* Micromanaging is necessary for some aspects of base-building as well (if I want to build a dining room with five tables and chairs, the tables and chairs have to be built before I can designate where they will go).
+* Clunky user interface necessitates third-party tools to integrate with the game and make common tasks easy (e.g. managing labours on a large number of dwarves).
+* The game does not make it obvious why certain things should be done or what might be important, until potentially it's too late (why do I want alcohol, why aren't my hunters/fishers bringing back food, why aren't my dwarves doing the jobs I want them to do)
 * The game does not make it obvious how to do certain things (there are enemies attacking my fortress, how do I fight them or make them go away?)
