@@ -61,6 +61,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Robust design and scalable design are key
 * Simple processes can combine in interesting ways to form vastly complex systems
 * The balance between speed/volume and quality is difficult to achieve
+* When we work together towards a common goal, we can achieve more than would be possible on our own
 
 ## Constraints
 
@@ -154,6 +155,31 @@ The player is an artificial intelligence in charge of designing and building a m
 * Repetive story, tutorials that force early-game development along the same lines in every game
 * Manual work for longer than necessary in order to establish basic processes
 * Attention-demanding messaging
+
+## What other games does the target audience enjoy?
+
+* Factory builders
+  * Factorio
+  * Satisfactory
+  * Dyson Sphere Program
+  * Modded Minecraft (GregTech, Mekanism, IC2, Omnifactory)
+* Zach-Like programming games
+  * Opus Magnum
+  * Infinifactory
+* Real-time strategy games
+  * Age of Empires
+  * Starcraft
+* Base-builder games
+  * Dwarf Fortress
+  * Evil Genius
+* 4X games
+  * Civilization
+  * Stellaris
+* Simulation games
+  * RollerCoaster Tycoon
+  * SimCity
+* Games with detailed crafting mechanics
+  * Atelier series
 
 ## Uncertainties
 
@@ -293,3 +319,21 @@ The player is an artificial intelligence in charge of designing and building a m
 * The game does not make it obvious why certain things should be done or what might be important, until potentially it's too late (why do I want alcohol, why aren't my hunters/fishers bringing back food, why aren't my dwarves doing the jobs I want them to do)
 * The game does not make it obvious how to do certain things (there are enemies attacking my fortress, how do I fight them or make them go away?)
 * Permanent loss of progress and permanent game end conditions.
+
+## Atelier Series games
+
+### What Works
+
+* Very detailed crafting system where the quality and attributes of ingredients directly influence the end product.
+* Combat is fast-paced and flows well. The player can craft better weapons, armour, and items to aid their party in combat.
+* The player can craft better gathering tools to help them exploit new resources or make it easier to find rare resources / high quality resources.
+* Beautiful graphics make the world a pleasant place to explore.
+* There are lots of places to go and secrets to find in the world.
+* Resources spawn at fixed locations on the map, so once they are discovered the player can easily re-visit those locations to collect what they need. As the player gains access to new gathering tools, existing resource deposits yield new/different resources.
+
+### What Doesn't Work
+
+* Once things like resource duplication are unlocked, a lot of the joy of crafting vanishes.
+* Positive feedback loops destroy gameplay balance and trivialize crafting.
+* No way to automate batch crafting of commonly used items.
+* Resource extraction must be performed manually. Farming exists and can produce any resource the player has gathered before, but it is extremely limited in scale and the obtained resources are random within a given category.
