@@ -338,6 +338,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Very detailed crafting system where the quality and attributes of ingredients directly influence the end product.
 * Combat is fast-paced and flows well. The player can craft better weapons, armour, and items to aid their party in combat.
 * The player can craft better gathering tools to help them exploit new resources or make it easier to find rare resources / high quality resources.
+* The quality of resources and crafting materials influences the strength of the final product (higher-quality weapons do more damage, higher-quality armour provides better protection, higher-quality consumables have stronger effects). Players are encouraged to pay attention to quality and craft the highest-quality products they can. 
 * Beautiful graphics make the world a pleasant place to explore.
 * There are lots of places to go and secrets to find in the world.
 * Resources spawn at fixed locations on the map, so once they are discovered the player can easily re-visit those locations to collect what they need. As the player gains access to new gathering tools, existing resource deposits yield new/different resources.
