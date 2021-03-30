@@ -1,4 +1,4 @@
-# Thematics
+# Themes
 
 # Mechanics
 
@@ -70,6 +70,7 @@
 * Player avatar has a movement speed and reach, and is restricted by terrain and obstacles.
 * A lot of things in modded Minecraft are the way they are because of engine limitations (for example, the capacity of a bucket).
 * Some mods (such as GregTech) have maintenance mechanics that require manual intervention by the player (this can be automated much later in the game, but it is expensive and non-trivial to do so).
+* In-game documentation is non-existent for many large mods.
 
 ## Satisfactory
 
@@ -89,21 +90,28 @@
 * Although the map is very large, engine limitations restrict the ultimate size of a factory.
 * The production goals are constantly changing, which means that automation is not always meaningful. Some players handcraft their way through the early game even when automation exists and is easy to set up, because they know the goals will change after they are completed (so the gameplay goal becomes "make 50 iron sticks, hand them in, make 50 concrete, hand it in, etc."). Handcrafting is easy and trivial (select the recipe and hold down the crafting button).
 * The factory never has interesting problems to deal with. Resource patches are infinite (because the world is finite), so once every source of iron is being exploited, there is no more room to grow.
-* Combat is uninteresting (hit the enemy with a stick until it disappears) and only a few basic enemy types are encountered. Enemies never come to the player or try to mess with the factory in any way. 
+* Combat is uninteresting (hit the enemy with a stick until it disappears) and only a few basic enemy types are encountered. Enemies never come to the player or try to mess with the factory in any way. Resource deposits are usually guarded by a single feral hog, so players come to expect this and won't be surprised. Some enemies are visually scary (the game has an arachnophobia option to remove the 3D model of several spider-like enemies).
 
 ## Evil Genius
 
 ### What Works
 
 * Base building aspects are satisfying.
+* The game is visually appealing, and the visual design plays well with the theming of the game (vaguely 1960s spy thriller spoof).
 * Players can build complex devices to trap enemy agents and deal with them automatically.
+* Enemy agents have a number of ways of getting into a base, and of causing trouble while they're there. Players are rewarded for building well-designed and well-guarded bases. 
+* The player has an omniscient viewpoint even though a player avatar (the Evil Genius) exists in the game. The player can order construction anywhere they can see. The player can pause the game to think and make decisions. Construction can be designated while the game is paused.
+* Limited build area introduces a constraint to base design.
 
 ### What Doesn't Work
 
 * Research and missions are essentially just a time-gate (you can throw more minions at a mission to make it go faster, reduce heat, etc. but this is very imprecise) and are not satisfying to complete.
-* Resource management is not an interesting problem to solve.
+* Resource management is not an interesting problem to solve. Minions are available in infinite supply over time and are totally expendable.
+* In contrast to the base design, the world map plays and feels like an abstraction of a system that could be much richer and more complex.
 * Research and missions must be constantly micromanaged.
 * Cannot directly control minions. Cannot prioritize tasks ("ignore the agent who just arrived, capture the agent about to get away").
+* The automation aspect of the game is limited. 
+* Some aspects of the game, especially the first in the series, have not aged well due to crass humour and stereotyping.
 
 ## Dwarf Fortress
 
@@ -111,6 +119,9 @@
 
 * Extremely high level of detail in the simulation is very satisfying.
 * Base building aspects are satisfying. Exploration is interesting.
+* Enemy raiders, thieves, and sieges, and forgotten beasts, have a large number of ways of accessing the fortress and goals to accomplish while they're there. Players are rewarded for well-designed, well-guarded/well-defended bases.
+* Omniscient top-down view allows players to move quickly between different areas of attention, make changes or designations in many different parts of the map, and oversee production. The player can pause the game to make decisions, order designations, and assess the situation.
+* Base design impacts the work efficiency of the dwarves, who move slower when burdened with heavy objects, need to travel through the fortress to get materials, and slow each other down when travelling through cramped corridors.
 * Procedural generation and lack of a fixed story make different playthroughs unique.
 * Caravans provide a sink for created goods and a way to get access to items or materials that are hard to produce. 
 
