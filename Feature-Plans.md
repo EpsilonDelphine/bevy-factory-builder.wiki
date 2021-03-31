@@ -52,8 +52,43 @@
 * Solar panels produce power passively, but only a small amount. They may require periodic maintenance in order to avoid losing efficiency. Solar panels must be placed where they can see the sky (nothing opaque can be placed directly over top of them).
 * Wind turbines produce power passively, but only a small amount. They also require periodic maintenance. Wind turbines operate at maximum efficiency at high altitudes and where they have lots of free space in the same horizontal plane. Obstacles will block the wind and reduce efficiency.
 * Combustion generators burn solid or liquid fuels to produce power. In V1, the solid fuel of choice is coal. Combustion generators also require periodic maintenance in order to avoid losing efficiency.
-* Power distribution (TBD)
 * Backup batteries/capacitor banks (TBD)
+
+For power distribution, there are a few options:
+* Power poles with limited connection distance and infinite throughput (in the style of Factorio).
+  * Advantages:
+    * Power system calculations are very easy (energy in - energy out)
+    * Power distribution is easy for the player to reason about (are my machines in range of a power pole, is the power pole hooked up to my generators, do I have enough energy production to supply my factory)
+  * Disadvantages:
+    * In a 3D environment, the restriction that power poles take up space may not be an interesting limitation to design around.
+    * The only real design space for upgrades is in connection distance or distribution range
+    * The system is set-and-forget, maintenance would be limited to repairing potential broken connections (and redundant designs would be trivial to achieve)
+    * Requires non-intuitive decisions to be made with respect to energy priority (e.g. Factorio accumulators having lower priority than all other energy producers)
+* Power poles with limited connection distance and limited distribution capacity, but infinite throughput (in the style of Satisfactory).
+  * Advantages:
+    * Many of the advantages of the above.
+    * Limiting the number of connections adds an interesting but simple restriction to the design space 
+    * Better power poles can be made available through research as the game progresses, which will increase the player's ability to build bigger factories more easily while spending fewer resources on power poles.
+  * Disadvantages:
+    * A common complaint of Satisfactory players is that the maximum number of connections for early-game power poles (4) is too small. This is because, when running a power line through a factory, two connections are taken up by the previous and next power pole in the line. This leaves only two connections for machines (or branching power lines). 
+* Power poles with limited connection distance and limited throughput, but which can be connected to any machine (in the style of Redstone Flux conduits).
+  * Advantages:
+    * Adds a design-space limitation that is realistic without being a major hurdle for players to overcome.
+    * Allows for meaningful upgrades throughout to game to get e.g. more powerful substations or transmission lines that can handle more power.
+    * Allows for upkeep/maintenance challenges without being too intrusive (power poles could work at reduced efficiency or fail completely)
+  * Disadvantages:
+    * Power system calculations are a bit harder to do (a network flow must be computed) and this in turn makes the system a little harder to reason about (players may not understand why they can't get the throughput they expect)
+    * Could motivate boring optimal strategies (building tons of basic power poles in parallel to increase the maximum flow...but on the other hand, real-life systems do exactly the same thing, and the solution of "if you need more power, build another transmission line" is easy to discover)
+    * Requires more micromanagement on the part of the player (which power poles are part of which distribution networks, which machines connect to which power poles)
+* Power poles with limited connection distance, limited throughput, and voltage restrictions (i.e. high-voltage transmission line power must be stepped down to lower voltages before it is distributed to machines) (somewhat in the style of IC2/GregTech).
+  * Advantages:
+    * Adds multiple realistic design-space limitations that are more challenging to overcome
+    * Upgrades are meaningful and expand the player's power (higher voltages allow more powerful machines to be used, better long-distance power transmission makes building remote outposts easy)
+  * Disadvantages:
+    * Keeping track of voltage and current requirements will not be easy and requires extra bookkeeping on the part of players in order to avoid making mistakes.
+    * The calculations become more difficult and could be hard to scale up (now the exact per-machine flow of energy has to be computed)
+    * Requires a great deal of micromanagement on the part of the player (now it matters which machines connect to which distribution network and how power poles / transformers connect to each other)
+    * Upgrading machines under such a system is very difficult because upgrades cannot be done one part at a time, but rather all at once (if there is any mismatch between any machine and the power it receives, it won't work)
 
 ### Robots
 
