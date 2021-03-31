@@ -366,6 +366,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Often, space limitations are a factor, as products take up large volumes and can collide with each other, and the total build area is restricted.
 * 3D factory construction with total freedom of movement of the character allows for the full build volume to be used in interesting and creative ways.
 * Logic gates and controllable parts allow for creative builds in sandbox mode (e.g. cellular automata).
+* The game can be paused or slowed down to debug a factory. The factory can be reset at any time and as often as needed in order to fix or improve the design. The player has as much time as they need to think through a solution.
 
 ### What Doesn't Work
 
@@ -373,6 +374,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Level-based progression means that the player only has the opportunity to build small factories that make one or two things, instead of large planet-wide factories.
 * Factory blocks have zero cost and are available in unlimited supply with no restriction.
 * Exploiting gameplay mechanics has led to unintended puzzle solutions, such as scuzz blocks (factory blocks that become welded to input items in order to make them easier to manipulate, then destroyed at the end of the factory) and "giant rotating arms" (lines of factory blocks that allow for items to be moved very large distances across the factory in a single step, exploiting the fact that a rotator has infinite torque and can rotate an object of any dimensions exactly 90 degrees in a single step). These solutions were considered un-fun by the community because their use inherently means that a factory cannot run infinitely and is therefore not in the spirit of the game (since there is no way to get more factory blocks while the factory is running), and that GRA solutions are often far superior with less effort. This led to a schism in the leaderboards and community between GRA and no-GRA solutions because many clever solutions were displaced. Scuzz blocks were eventually removed from the game by the developers, but GRAs were deliberately left in place.
+* The player cannot build anything while the factory is running, even while the simulation is paused. It may be difficult to visualize the previous positions of important components while moving through the factory. 
 
 # Terminology
 
