@@ -205,6 +205,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Easy access to automation from almost the start of the game means very little waiting around for things to happen or handcrafting/hand-mining (at least in vanilla). Quality of life tools arrive when they are most likely to be relevant (in vanilla).
 * Handcrafting is very easy. The player can craft any hand-craftable item if the necessary raw materials are in their inventory. The game will calculate the crafting tree and craft the intermediates automatically.
 * The crafting time on items that the player does not need in large quantities right away (e.g. assembling machines) is very short, so the player will not feel bad about putting off automating these things for a while. On the other hand, the crafting time of things like science packs or advanced circuits is very long, so the player will want to automate these things right away (and doing so is always good). The player is forced to craft at least a few science packs by hand so that they can feel how long the crafting time takes and understand that there is a better way. This naturally guides gameplay. Some items cannot be handcrafted at all (from basic processes like smelting iron ore up to oil refining).
+* Support for mods is first-class. Downloading and enabling/disabling mods is all done through an in-game mod portal. Mods integrate natively with the game through a Lua API.
 
 ### What Doesn't Work
 
@@ -233,6 +234,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Mods such as GregTech introduce alternate processing chains for resources (many ores yield iron, nickel, copper, silver, gold, etc. as byproducts of different processing steps) and resources that can be obtained through many different means (electrolysis of many ores yields hydrogen and oxygen gas as a byproduct). Ores can be processed in different ways depending on the technology that is available and what byproducts are desirable.
   * The circuit progression mechanic in GregTech and Omnifactory explores an interesting design space, where the player must rely on expensive recipes to "bootstrap" the construction of machines that both provide an alternate, less expensive recipe and allow the construction of the next tier of circuit with a recipe that is also initially expensive.
 * Mods such as GregTech introduce interesting design challenges (the Cleanroom multiblock, for example, in which machines have to be built in a highly restricted space that the player cannot easily access once it is running).
+* Support for mods (in vanilla Minecraft itself) allows for the game to be extended and enhanced.
 
 ### What Doesn't Work
 
@@ -268,6 +270,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Many mods introduce an extremely large number of different machines, which must be built individually. Machines choose the recipe they perform based on the inputs they are given and the type of machine. This leads players to build early-game "machine shops" with one of every basic machine for semi-automatic processing. Later in the game, it becomes very difficult to keep track of the different types of machines as well as what they are producing without explicit labels (such as signs). 
 * It is not easy to replace or upgrade machines. In some mods, such as GregTech and Omnifactory, connecting a machine to the wrong supply voltage will cause it to explode or not perform at 100% efficiency (because it does not get enough power). This means that machines cannot be upgraded in place without also replacing most of the power connections, which will affect any other machine connected to the same supply. 
 * Some high-tier machines are prohibitively expensive to build with respect to required materials and time needed to build all of their parts, to the point where players are encouraged to use lower-tier machines even when significantly better machines are available (e.g. Omnifactory making LuV+ (Tier 6+) machines require components that must be manufactured very, very slowly in an Assembly Line, which is also difficult to parallelize, and requiring resources that are hard to get, whereas IV (Tier 5) machines can be automatically crafted very quickly and from resources that are readily available)
+* Mod support is not first-class. Mods must be downloaded from third-party websites and a third-party mod loader must be used. A mod can contain arbitrary Java code and could theoretically change the game in any way, potentially causing conflicts with the base game or other mods.
 
 ## Satisfactory
 
@@ -276,6 +279,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * The game is graphically advanced and the planet feels like a living, breathing world.
 * There are areas on the map that are hazardous to the player until they get access to technology to deal with these problems (e.g. toxic gas clouds that require a hazmat suit).
 * Alternative recipe options can be discovered and researched later in the game to get more value out of materials.
+* Mods are available to enhance gameplay with new additions.
 
 ### What Doesn't Work
 
@@ -290,6 +294,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Combat is uninteresting (hit the enemy with a stick until it disappears) and only a few basic enemy types are encountered. Enemies never come to the player or try to mess with the factory in any way. Resource deposits are usually guarded by a single feral hog, so players come to expect this and won't be surprised. Some enemies are visually scary (the game has an arachnophobia option to remove the 3D model of several spider-like enemies).
 * Nothing in the game is aligned to a grid, which makes it very difficult to organize builds. Constructed square floors are available but machines do not snap to them (apart from being placed on the surface) or align to other machines. Conveyor belts can be built freely through 3D space with turning radius and height limitations, but running multiple belts parallel to each other isn't always easy.
 * Better power options come later than they would be useful. Coal power is relatively far into the technology tree. Power in the early game is produced by biomass generators. The first two generators come for free with the main hub building, but they must be hand-fed by the player. Later on, the player can build additional biomass generators that are belt-fed. However, trees and leaves can only be collected manually. As a result, the early game requires the player to perform constant upkeep and collection of a resource that cannot be automated.
+* Mod support is not first-class. Mods must be downloaded from a third-party website and a third-party mod loader must be used. Mods can contain arbitrary C++ code.
 
 ## Evil Genius
 
@@ -325,6 +330,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Procedural generation and lack of a fixed story make different playthroughs unique.
 * Caravans provide a sink for created goods and a way to get access to items or materials that are hard to produce.
 * Everything in the game is aligned to a 3D grid.
+* Modding is supported and the data files ("raws") of the game can be edited to tweak various gameplay aspects.
 
 ### What Doesn't Work
 
@@ -342,6 +348,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * In fortress mode, the player has a limited ability to interact with the ongoing narrative arcs in the world. A lot of the things your dwarves can do have limited practical value (such as writing books or composing songs). 
 * Dwarves have moods, relationships, and preferences, but these interactions and systems are only just barely exposed to the player. Understanding how to make dwarves personally satisfied requires lots of micromanagement, or else one-size-fits-all solutions like waterfalls in the dining room.
 * The third dimension is important in this game but the default view only shows a 2D slice. Understanding ramps, channels, stairs, etc. requires flipping back and forth between different views.
+* Modding may be limited to alteration of features that are already in the game as opposed to adding completely new systems. 
 
 ## Atelier Series games
 
