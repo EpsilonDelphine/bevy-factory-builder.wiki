@@ -304,8 +304,8 @@ The player is an artificial intelligence in charge of designing and building a m
 * Resource management is not an interesting problem to solve. Minions are available in infinite supply over time and are totally expendable.
 * In contrast to the base design, the world map plays and feels like an abstraction of a system that could be much richer and more complex.
 * Research and missions must be constantly micromanaged.
-* Cannot directly control minions. Cannot prioritize tasks ("ignore the agent who just arrived, capture the agent about to get away").
-* The automation aspect of the game is limited. 
+* Cannot directly control minions. Cannot prioritize tasks ("capture these two agents, but capture the agent about to get away first").
+* The automation aspect of the game is limited. For the most part, your lair runs itself, and operations such as research or mission coordination are done by your minions without meaningful player interaction.
 * Some aspects of the game, especially the first in the series, have not aged well due to crass humour and stereotyping.
 
 ## Dwarf Fortress
@@ -330,9 +330,11 @@ The player is an artificial intelligence in charge of designing and building a m
 * Clunky user interface necessitates third-party tools to integrate with the game and make common tasks easy (e.g. managing labours on a large number of dwarves).
 * The game does not make it obvious why certain things should be done or what might be important, until potentially it's too late (why do I want alcohol, why aren't my hunters/fishers bringing back food, why aren't my dwarves doing the jobs I want them to do)
 * The game does not make it obvious how to do certain things (there are enemies attacking my fortress, how do I fight them or make them go away?)
-* Permanent loss of progress and permanent game end conditions.
+* Permanent loss of progress and permanent game end conditions. Randomness associated with these events (e.g. a fell mood causing a dwarf to murder another dwarf to obtain crafting materials).
 * The availability of important resources (wood, iron, coal) is unpredictable and not guaranteed in every location.
 * Some game mechanics (movement of fluids, temperature, large numbers of pets) are known to reduce game performance and players are encouraged to either not use these features or engage in workarounds to mitigate the performance drop.
+* In fortress mode, the player has a limited ability to interact with the ongoing narrative arcs in the world. A lot of the things your dwarves can do have limited practical value (such as writing books or composing songs). 
+* Dwarves have moods, relationships, and preferences, but these interactions and systems are only just barely exposed to the player. Understanding how to make dwarves personally satisfied requires lots of micromanagement, or else one-size-fits-all solutions like waterfalls in the dining room.
 
 ## Atelier Series games
 
@@ -349,13 +351,13 @@ The player is an artificial intelligence in charge of designing and building a m
 ### What Doesn't Work
 
 * Once things like resource duplication are unlocked, a lot of the joy of crafting vanishes.
-* Positive feedback loops destroy gameplay balance and trivialize crafting.
+* Positive feedback loops destroy gameplay balance and trivialize crafting, making it too easy to get 999 quality items and top-tier crafting materials with stacking bonuses on weapons/armour.
 * No way to automate batch crafting of commonly used items.
 * Resource extraction must be performed manually. Farming exists and can produce any resource the player has gathered before, but it is extremely limited in scale and the obtained resources are random within a given category.
 
 # Terminology
 
-## What is the device called which automatically moves items in and out of machines?
+## What is the device called which transfers items between machines / in and out of machines?
 
 * **Factorio**: inserters. Moves items one at a time from one tile to the opposite tile. Automatically takes from / inserts into inventories and machines. The throughput of an inserter is actually quite difficult to calculate. Better inserters have faster movement speeds, or can interact with things that are two tiles away. Other inserters can move multiple items at once when moving between inventories/machines, e.g. when unloading trains into chests. Modded inserters are adjustable and can have their input and output "targets" set to any tile within a certain distance. Some inserters can be filtered to take specific items or ignore specific items.
 * **Vanilla Minecraft**: hoppers. Hoppers have an inventory and can take items out of an inventory they are placed below and insert items into an inventory either below them or to one side. This includes machines like furnaces. Transporting items upwards requires creative leverage of gameplay mechanics and physics, and can't be done with vanilla hoppers.
