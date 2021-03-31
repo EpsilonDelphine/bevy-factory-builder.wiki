@@ -103,11 +103,30 @@ For power distribution, there are a few options:
 * Robots perform maintenance tasks to restore the productivity of long-running machines. 
   * Maintenance tasks are created silently and automatically. The threshold at which maintenance is scheduled is customizable.
   * Machines can also be scheduled for periodic preventative maintenance. 
+* Some robots are general-purpose, and some are specialized. The player starts the game with a small number of general-purpose robots. As the player researches new technologies, they will be able to assemble more specialized robots. Specializations could include fast construction, more efficient maintenance, fast movement, larger cargo capacity, faster demolition/terrain clearing, etc.
+* Since no player avatar exists that has power comparable to robots, there must be a way to escape from the failure state of somehow having no robots. One way to do this is to give the player the option to deploy an "emergency backup robot" if no robots are currently active, or to put this ability on a long cooldown. This should not cost resources, but it should also not be a way to get robots or resources for free (e.g. deploy a backup robot, immediately scrap it for parts, repeat).
+  * An alternative here is that robots do not break down or stop working, only slow down / operate at reduced efficiency if they are not properly maintained or provided power. If environmental forces can destroy robots, this won't work. If the player can deactivate robots, they should not be permitted to deactivate their last active robot.
+* The player has a limit on the maximum number of robots that can be in operation at once. This can be increased to operate bigger fleets or more powerful robots with bigger demands.
+  * For example, the player can build server farms which provide a "CPU time" budget, and each active robot reserves a certain portion of CPU time.
+  * A careful balance has to be struck between making early-game population increases affordable and not making them too easy or too good later in the game when resources are more plentiful. One way to do this is to make early-game technology in this space provide a small amount of population which is enough to support early robots, and make late-game robots use proportionally more population the more advanced they become, with late-game technology being significantly more space efficient for the population it supports. (As a worked example with numbers, suppose the limiting resource is called "CPU time". A basic server provides 2 units of CPU time. A basic robot requires 1 unit of free CPU time. Early in the game, basic servers are expensive. Later in the game, an advanced robot requires 5 units of CPU time. At this point, basic servers are less expensive for the resources available to the player, but the number of basic servers required to support each advanced robot is more than the number required to support each basic robot. At this point, the player can build more basic servers and either have a large number of basic robots or a small number of advanced robots. Even later in the game, an advanced server might provide 8 units of CPU time, with a corresponding resource cost. The advanced server should take up a similar amount of space as the basic server so that players will recognize it is a worthwhile upgrade because it provides more CPU time per unit area. It could also be more power-efficient as well. The cost is another factor which would allow players to start with one or two advanced servers and later build many more.)
+
+### Machines
+
+* Machines are stationary entities that perform useful work in the player's factory.
+* Machines need to be protected from the elements / external world (e.g. rain, extreme temperatures, dust, pollution)
+* Machines are specialized for the kind of work they do, and are flexible in the specific tasks they perform, but are assigned a single task ("recipe") to perform at a time.
+  * For example, a smelter cannot perform circuit board assembly; a smelter is capable of smelting many different types of ore; a smelter is designated to perform one specific smelting "recipe" at a time.
+* Machines are able to receive items and fluids as inputs, and produce items and fluids as outputs.
+* Machines cannot receive items or fluids that are not part of the specific task / "recipe" they are assigned.
+  * A machine's recipe can be changed once it is set. If the machine's inputs contain items that do not correspond to the new recipe, they are marked to be cleaned up by robots. If the machine's inputs contain fluids that do not correspond to the new recipe, the remaining fluids are destroyed. The recipe change takes effect after the machine finishes its current operation. (This addresses the issue in games such as Factorio where changing a recipe while a machine is working causes the ingredients to be lost.)
+  * If a machine is designated for deconstruction while it is operating, the deconstruction is paused until the current operation finishes. At that point, the machine will stop performing work and mark itself and its contents for deconstruction. (This addresses the issue in games such as Factorio where deconstructing/mining a machine while it is working causes the ingredients to be lost.)
+  * A machine can be "emergency stopped", which immediately halts the work it is performing and clears its recipe, but destroys the ingredients in the process.
+* Some machines occupy more than one tile of space on the map.
+* Generally, machines completely prevent movement through the space they occupy.
+* Some machines require maintenance to continue functioning for long periods of time.
   * If a machine's efficiency drops below a certain threshold or stops working completely due to lack of maintenance, the player is informed via an alert.
   * For basic machines, all that is involved in maintenance is a robot going over to the machine and spending a small amount of time. No resources are needed. 
   * For advanced machines, performing maintenance may involve replacing parts. The old parts can be recycled in various ways.
-
-### Machines
 
 ### Graphics
 
