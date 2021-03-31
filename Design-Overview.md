@@ -82,12 +82,11 @@ The player is an artificial intelligence in charge of designing and building a m
 * Machines are stationary workers that can perform different processes. There are different types of machines for different processes. Machines are specialized. Each type of machine can usually only do one thing. Machines perform these processes more efficiently than robots because of specialization. The player can create more machines to increase their productivity. Building machines is easy if the necessary materials are available. Some machines occupy more than one tile.
 * Energy is a currency that represents the ability to operate machines and robots. Energy is produced by generators. Some generators (such as solar panels) produce energy without consuming any resources. Other generators (such as combustion generators or turbines) consume resources in order to produce energy.
   * Robots have a battery that stores energy for them to use. If the battery runs low, they will try to recharge it as soon as they are not doing anything else. If the battery runs out completely, they will operate very slowly and inefficiently until it is recharged.
-  * Machines do not have a battery and consume energy continuously while they are operating. 
+  * Machines do not have a battery and consume energy continuously while they are operating. If a machine does not receive enough energy, it will operate at a reduced speed/efficiency.
 
 ## How can the player interact with the world?
 
 * Designation: The player designates areas to be cleared of obstacles and designates the placement of factory rooms and machines. Robots act upon these designations and are in charge of collecting necessary materials to carry out the tasks. The player can use a blueprint system for rapid construction of frequently-used systems.
-* Work Orders: The player can designate work orders to be carried out by robots. This involves the manufacture of a specific number of a particular product. The player can designate these orders as one-time, repeating, or to be activated when certain conditions are met (such as having above or below a certain number of the same or another product). Robots act upon work orders and will use specially designated machines to manufacture the desired products.
 * Task Prioritization: The player can view all active and pending tasks to be completed and raise or lower the priority of individual tasks. This is useful because the player has a limited number of robots available to carry out tasks and it is not easy to make more on-demand. Therefore, when looking to expand rapidly, some tasks will be more or less important than others. 
 * Task Grouping: Robots can be assigned to handle tasks in a specified area or from specified locations only. This is useful for the player to manage because it can be used to optimize the spatial locality of robots.
 
@@ -122,7 +121,7 @@ The player is an artificial intelligence in charge of designing and building a m
 ## What unusual features does the target audience appreciate?
 
 * Linux builds
-* Mechanical transparency, details of processes and systems available if they are needed
+* Mechanical transparency, details of processes and systems available if they are needed, "showing one's work" with respect to calculations
 * Endless replayability
 * Fine-tuned settings
 * Modding
@@ -148,11 +147,12 @@ The player is an artificial intelligence in charge of designing and building a m
 * Permanent loss of progress or permadeath
 * Lack of a clear direction or a clear path forward
 * Repetitive need for manual intervention
-* Optimal playstyles or builds
+* Optimal playstyles or builds, "there's only one way to do it", dominant strategy
+* Bias against "building big" or using certain gameplay features because they result in poor performance
 * Unbalanced gameplay mechanics, exploits that trivialize the game, oversights that make progression impossible
 * Situations where the best way to make progress is to wait and do nothing for a very long time ("idle gameplay")
 * Crass humour, macho culture, stereotyped characters, gratuitous violence, sexualization, fetishization
-* Repetive story, tutorials that force early-game development along the same lines in every game
+* Repetitive story, tutorials that force early-game development along the same lines in every game
 * Manual work for longer than necessary in order to establish basic processes
 * Attention-demanding messaging
 
@@ -184,7 +184,6 @@ The player is an artificial intelligence in charge of designing and building a m
 ## Uncertainties
 
 * How important is migration of save files across different versions of the game?
-* How important is first-class support for player-created content (e.g. mods) to the game?
 * How can the game be easily differentiated from other games in similar genres?
 
 # Related Work
@@ -197,6 +196,7 @@ The player is an artificial intelligence in charge of designing and building a m
   * Blueprints
   * Trains, automated rail schedules
   * Construction and logistic robots
+  * Upgrade planner
 * The engine is highly optimized and designed to simulate very large factories.
 * Procedurally generated maps make different playthroughs unique.
 * Science packs provide a natural resource sink and drive growth in the factory.
@@ -209,13 +209,13 @@ The player is an artificial intelligence in charge of designing and building a m
 
 * Lack of proper base building. The usable area is infinite, and you rarely have to do anything special to make it useful (cliff explosives/landfill being the rare exceptions, but often it is easier to build somewhere else). This also takes a potential challenge away of having to build things in a constrained area. (Combat addresses this somewhat, but it's not a perfect solution.)
 * No joy in discovering new things.
-* Combat is very one-sided against the player at the start of the game, and then becomes essentially a solved problem partway through the game with passive defences. Combat can potentially result in permanent loss of progress. Many players turn combat off because it is not an interesting part of gameplay.
+* Combat is very one-sided against the player at the start of the game, and then becomes essentially a solved problem partway through the game with passive defences like laser turrets that cost no resources except power. Combat can potentially result in permanent loss of progress. Many players turn combat off because it is not an interesting part of gameplay.
 * Many large overhaul mods (e.g. Pyanodon's mods) have an extremely slow and grindy early game before good automation tools become available to the player. Quality of life tools are often gated behind hundreds of hours of gameplay because having them is considered "overpowered".
-* Base building can be slow because the player avatar has a movement speed and is restricted by terrain and obstacles. Construction robots and radars help with this somewhat, but building a base-wide roboport and radar network is not easily done. There are still some things that the player has to do by hand and in person (adjust combinators, rotate parts, change recipes in assembling machines).
+* Base building can be slow because the player avatar has a movement speed and is restricted by terrain and obstacles. Exploration can be slow for the same reason. Construction robots and radars help with this somewhat, but building a base-wide roboport and radar network is not easily done. There are still some things that the player has to do by hand and in person (adjust combinators, rotate parts, change recipes in assembling machines).
 * Boring optimal strategies (logistic assemblers surrounded by beacons, optima created by productivity/speed module placement), few interesting decisions. A lot of endgame factories look the same, even when built by different players (city block design).
-* Power generation also follows boring optimal strategies (solar panels + accumulators in a specific ratio). Advanced power systems (e.g. nuclear) are not considered viable because of performance concerns at scale.
-* On the one hand, recipes and materials in the vanilla game are often criticized as lacking complexity or depth. On the other hand, many mods (e.g. Bob's mods, Angel's mods, Pyanodon's mods) introduce a lot of complexity for the sake of complexity. Some processes are difficult to follow. Automating some intermediates is not useful except as a means to an end in a more complex production line (see also "micro-crafting"). Balancing the complexity of recipes with player progression is not often considered. Sometimes there is no clear path forward.
-  * A particularly bad example of this (in my opinion) is in Pyanodon's mods, where the player must find and exploit every basic metal resource in the game (of which there are at least 10) before they are able to set up green science production, and where an extremely large number of intermediate products are necessary in order to automate the second tier of circuits, many of which are not immediately useful for anything else right away and several of which are only used in the production of that specific circuit.
+* Power generation also follows boring optimal strategies (solar panels + accumulators in a specific ratio). Advanced power systems (e.g. nuclear) are not considered viable because of performance concerns at scale. Power becomes a solved problem partway through the game.
+* On the one hand, recipes and materials in the vanilla game are often criticized as lacking complexity or depth. On the other hand, many mods (e.g. Bob's mods, Angel's mods, Pyanodon's mods) introduce a lot of complexity for the sake of complexity or "realism". Some processes are difficult to follow (additional mods, or lots of pencils and paper, may be required to figure out what raw materials and recipes are needed to make some eventual end product or design a production line). Automating some intermediates is not immediately useful except as a means to an end in a more complex production line (see also "micro-crafting"). Balancing the complexity of recipes with player progression is not often considered. Sometimes there is no clear path forward.
+  * A particularly bad example of this (in my opinion) is in Pyanodon's mods, where the player must find and exploit every basic metal resource in the game (of which there are at least 10) before they are able to set up green science production, and where an extremely large number of intermediate products are necessary in order to automate the second tier of circuits, many of which are not immediately useful for anything else right away and several of which are only used in the production of that specific circuit. The player can easily get discouraged or lose interest at this point because the time and resource investment is too large compared to the payoff.
 * Some throughput calculations are surprisingly hard to do, e.g. how quickly an inserter can supply items to an assembling machine or how quickly a train can be unloaded. Most problems are solved by placing more inserters or faster inserters until everything "just works".
 * Fluid mechanics are imprecise. Designs such as "pumping stations" are necessary to keep pressure in long-distance pipes. Putting a pump directly on a pipe is usually bad because of fluid pressure mechanics. Fluid pipes are known to cause lag in large factories and players try to avoid them in high-level play.
 
@@ -223,35 +223,38 @@ The player is an artificial intelligence in charge of designing and building a m
 
 ### What Works
 
-* Base building is satisfying. Players that spend lots of time making bases look pretty will have things to show off to others and potentially make them curious about the game 
-* Exploration is satisfying
+* Base building is satisfying. Players that spend lots of time making bases look pretty will have things to show off to others and potentially make them curious about the game.
+* Exploration is satisfying. There are practical reasons to explore (uncovering ore veins, finding wild bees, raiding villages) as well as aesthetically pleasing reasons to explore (finding a rare structure, a beautiful forest, a rare biome).
 * Most technology mods have a well-defined progression (e.g. Mekanism's tiered components and circuits, GregTech's voltage tiers and materials) and this guides gameplay.
 * Opportunities for players to make interesting decisions, build complicated machines and watch them work, explore new systems.
 * Mods such as GregTech make better machines and technology available gradually, and new processes possible. Many mods focus on the processing and extraction of resources from ores as a key mechanic.
-* Mods such as GregTech introduce alternate processing chains for resources (many ores yield iron, nickel, copper, silver, gold as byproducts of different processing steps).
+* Mods such as GregTech introduce alternate processing chains for resources (many ores yield iron, nickel, copper, silver, gold, etc. as byproducts of different processing steps) and resources that can be obtained through many different means (electrolysis of many ores yields hydrogen and oxygen gas as a byproduct). Ores can be processed in different ways depending on the technology that is available and what byproducts are desirable.
   * The circuit progression mechanic in GregTech and Omnifactory explores an interesting design space, where the player must rely on expensive recipes to "bootstrap" the construction of machines that both provide an alternate, less expensive recipe and allow the construction of the next tier of circuit with a recipe that is also initially expensive.
 * Mods such as GregTech introduce interesting design challenges (the Cleanroom multiblock, for example, in which machines have to be built in a highly restricted space that the player cannot easily access once it is running).
 
 ### What Doesn't Work
 
-* Many large overhaul mods (e.g. GregTech) have an extremely slow and grindy early game before good automation tools become available to the player.
+* Many large overhaul mods (e.g. GregTech) have an extremely slow and grindy early game before good automation tools become available to the player. Early processes take a long time, especially when power is limited. Idle gameplay is encouraged.
 * Combat is not interesting and often extremely one-sided. Hostile mob encounters can result in permanent loss of progress.
-* In some mods (e.g. GregTech), making small mistakes can result in permanent loss of progress (incorrect voltages/amperages causing fires and machine explosions).
+* In some mods (e.g. GregTech), making small mistakes can result in permanent loss of progress (incorrect voltages/amperages causing fires and machine explosions). A cascading failure can destroy an entire factory and the storage of many items and send the player back to the Stone Age.
 * Knowledge of advanced engine mechanics is necessary to make things work (chunkloading, chunk boundaries).
 * Base building is not really possible to automate. There are no blueprint tools or automated construction tools. Players generally cannot scale up a production line by automatically duplicating an existing setup or designating a blueprint for automatic construction.
-* Player logistics are generally very limited. Factories do not have many tools for satisfying player conditions such as "keep at least this many of a manufactured item in stock in my storage system".
-* Power generation mechanics tend to follow a boring optimal strategy (Numismatic Dynamos in Omnifactory, Bio-Generators in Mekanism).
-* Long-distance transportation solutions such as minecarts exist, but are rarely used in modded play because the player does not need to do this:
+* Player logistics are generally very limited. Factories do not have many tools for satisfying player conditions such as "keep at least this many of a manufactured item in stock in my storage system". Tools and machines from different mods often do not work well together, and trying to make them communicate often reduces to a lowest common denominator (redstone) where it is supported. Logistics often reduce to "put everything in an Applied Energistics ME system, which can store huge numbers of items in a searchable index and can also automate on-demand crafting and processing"
+* Power generation mechanics tend to follow a boring optimal strategy (Numismatic Dynamos in Omnifactory, Bio-Generators in Mekanism). Passive power solutions tend to be the norm because anything else is considered too complex or too high-maintenance for the potential gain.
+* Long-distance power transmission is very rarely considered. Often, magic blocks that teleport energy are used because running a giant wire across the map is prohibitively expensive.
+* Long-distance transportation solutions such as minecarts exist, but are rarely used in modded play because the player has no reason to do so:
   * Mining by hand sometimes provides all the resources the player needs, obviating the need to build outposts and forward bases
-  * There are other ways to get large quantities of resources automatically or semi-automatically (e.g. Omnifactory's microminers and Deep Mob Learning, which provide 99% of the resources needed by a base in a permanently renewable fashion as soon as they are available)
-  * The player does not have the tools necessary to exploit these solutions, such as automated rail schedules or long-distance power transfer
+  * Engine limitations such as chunkloading encourage the player to keep all of their important machines spatially local to where they spend the most time
+  * There are often other ways to get large quantities of resources automatically or semi-automatically (e.g. Omnifactory's microminers and Deep Mob Learning, which provide 99% of the resources needed by a base in a permanently renewable fashion as soon as they are available, or any mod that provides "void mining" or "bedrock mining")
+  * The player does not have the tools necessary to exploit these solutions, such as automated rail schedules or long-distance power transmission
   * The player has strictly better solutions, such as instant resource teleportation across any distance and between dimensions (Tesseract spam in 1.7.10)
-* Redstone contraptions are not easy to build or maintain.
-* "Magic blocks", i.e. powerful machines that do everything, are considered uninteresting. On the other hand, making a lot of different machines and moving resources around is not always easy.
+* Redstone contraptions are not easy to build or maintain. Often, compact redstone tools such as logic gates are not provided, forcing players to use lots of resources and space for simple logic circuits.
+* "Magic blocks", i.e. powerful machines that do everything, are the norm, although this is considered uninteresting. On the other hand, making a lot of different machines and moving resources around is not always easy.
 * Vanilla Minecraft does not play nicely with automation and large builds, significantly limiting the effective size of the player's base.
 * Some mods force significant time investment to get access to new features (e.g. effort expended to find ore veins to get access to necessary resources; handcrafting and storage management before automation is available).
 * Handcrafting is clunky as the player has limited inventory space and no personal logistics. "Micro-crafting" is considered a flaw in some mods, where large quantities of many basic parts must be crafted individually (sometimes due to limitations of the crafting grid). Items cannot be crafted if any directly-required ingredient is not available.
 * There is not usually a resource sink requiring always-on automation. A lot of mid-game automation involves "on-demand" autocrafting, usually done with another mod such as Applied Energistics. As a consequence, early-game automation is often skipped in favour of rushing to get access to this mod as soon as possible because of the magnitude of the problems it solves. For the same reason, the lack of a real need for large amounts of resources outside of potential end-game goals may cause players to avoid complex processing techniques (e.g. Mekanism's ore quintupling, GregTech's thermal centrifuge processes) because the rewards for setting it up do not justify the investment of time and resources.
+* Even automation and logistics systems such as Applied Energistics do not have the built-in tools to perform certain important functions. The way to keep a certain number of a crafted item in stock at all times is not obvious. Support for crafting recipes that require both items and fluids is not a first-class feature, and requires a kludgy workaround implemented by a third-party mod. Support for crafting recipes that require more than 9 separate item stacks is not a first-class feature, and requires a second kludgy workaround implemented by a different third-party mod.
 * Progression is often gated by having access to a resource. This can include finding the resource (e.g. going to the moon for titanium in GregTech: New Horizons) and processing the resource (e.g. building the Electric Blast Furnace to process aluminium in most GregTech variants). Alternate recipes sometimes exist, but they are not the norm.
 * Resource utilization is often not balanced between stages of the game. End-game goals in some modpacks can cause the player to suddenly require millions of ingots of iron, etc. where nothing preceding this in the game required more than a stack or two at a time. This means that players who reach the end-game have not scaled up their production to be ready to tackle these goals, and will hit a progression wall.
 * Player avatar has a movement speed and reach, and is restricted by terrain and obstacles.
