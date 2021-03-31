@@ -14,6 +14,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * seeking to surpass humans | following in the footsteps of humans
 * advancement of technology and construction | decay of a failed civilization
 * rapid expansion and growth | careful quality manufacturing
+* breaking new ground through expansion and scaling up | supporting what already exists through infrastructure and foundations
 
 ## What narrative challenges does the player face?
 
