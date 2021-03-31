@@ -199,6 +199,7 @@ The player is an artificial intelligence in charge of designing and building a m
   * Upgrade planner
 * The engine is highly optimized and designed to simulate very large factories.
 * Procedurally generated maps make different playthroughs unique.
+* Everything in the game is aligned to a 2D grid, which makes it easy to organize builds.
 * Science packs provide a natural resource sink and drive growth in the factory.
 * Almost all "problems" in the game arise naturally out of the core gameplay loop ("I need plastic to make the next kind of science pack so I need to exploit a new resource and set up production", "I'm low on iron so I need more mining and smelting", "My research is too slow so I need to expand production").
 * Easy access to automation from almost the start of the game means very little waiting around for things to happen or handcrafting/hand-mining (at least in vanilla). Quality of life tools arrive when they are most likely to be relevant (in vanilla).
@@ -225,6 +226,7 @@ The player is an artificial intelligence in charge of designing and building a m
 
 * Base building is satisfying. Players that spend lots of time making bases look pretty will have things to show off to others and potentially make them curious about the game.
 * Exploration is satisfying. There are practical reasons to explore (uncovering ore veins, finding wild bees, raiding villages) as well as aesthetically pleasing reasons to explore (finding a rare structure, a beautiful forest, a rare biome).
+* Everything in the game is aligned to a 3D grid, which makes it easy to organize builds.
 * Most technology mods have a well-defined progression (e.g. Mekanism's tiered components and circuits, GregTech's voltage tiers and materials) and this guides gameplay.
 * Opportunities for players to make interesting decisions, build complicated machines and watch them work, explore new systems.
 * Mods such as GregTech make better machines and technology available gradually, and new processes possible. Many mods focus on the processing and extraction of resources from ores as a key mechanic.
@@ -286,6 +288,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * The production goals are constantly changing, which means that automation is not always meaningful. Some players handcraft their way through the early game even when automation exists and is easy to set up, because they know the goals will change after they are completed (so the gameplay goal becomes "make 50 iron sticks, hand them in, make 50 concrete, hand it in, etc." knowing that once the first bundle of iron sticks is handed in, they will not be requested again). Handcrafting is easy and trivial (select the recipe and hold down the crafting button).
 * The factory never has interesting problems to deal with. Resource patches are infinite (because the world is finite), so once every source of iron is being exploited, there is no more room to grow. The only limiting factors on the size of a base are electrical power and time.
 * Combat is uninteresting (hit the enemy with a stick until it disappears) and only a few basic enemy types are encountered. Enemies never come to the player or try to mess with the factory in any way. Resource deposits are usually guarded by a single feral hog, so players come to expect this and won't be surprised. Some enemies are visually scary (the game has an arachnophobia option to remove the 3D model of several spider-like enemies).
+* Nothing in the game is aligned to a grid, which makes it very difficult to organize builds. Constructed square floors are available but machines do not snap to them (apart from being placed on the surface) or align to other machines. Conveyor belts can be built freely through 3D space with turning radius and height limitations, but running multiple belts parallel to each other isn't always easy.
 
 ## Evil Genius
 
@@ -297,6 +300,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Enemy agents have a number of ways of getting into a base, and of causing trouble while they're there. Players are rewarded for building well-designed and well-guarded bases. 
 * The player has an omniscient viewpoint even though a player avatar (the Evil Genius) exists in the game. The player can order construction anywhere they can see. The player can pause the game to think and make decisions. Construction can be designated while the game is paused.
 * Limited build area introduces a constraint to base design.
+* Everything in the game is aligned to a 2D grid, which makes base building and organization easy.
 
 ### What Doesn't Work
 
@@ -318,7 +322,8 @@ The player is an artificial intelligence in charge of designing and building a m
 * Omniscient top-down view allows players to move quickly between different areas of attention, make changes or designations in many different parts of the map, and oversee production. The player can pause the game to make decisions, order designations, and assess the situation.
 * Base design impacts the work efficiency of the dwarves, who move slower when burdened with heavy objects, need to travel through the fortress to get materials, and slow each other down when travelling through cramped corridors.
 * Procedural generation and lack of a fixed story make different playthroughs unique.
-* Caravans provide a sink for created goods and a way to get access to items or materials that are hard to produce. 
+* Caravans provide a sink for created goods and a way to get access to items or materials that are hard to produce.
+* Everything in the game is aligned to a 3D grid.
 
 ### What Doesn't Work
 
@@ -335,6 +340,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Some game mechanics (movement of fluids, temperature, large numbers of pets) are known to reduce game performance and players are encouraged to either not use these features or engage in workarounds to mitigate the performance drop.
 * In fortress mode, the player has a limited ability to interact with the ongoing narrative arcs in the world. A lot of the things your dwarves can do have limited practical value (such as writing books or composing songs). 
 * Dwarves have moods, relationships, and preferences, but these interactions and systems are only just barely exposed to the player. Understanding how to make dwarves personally satisfied requires lots of micromanagement, or else one-size-fits-all solutions like waterfalls in the dining room.
+* The third dimension is important in this game but the default view only shows a 2D slice. Understanding ramps, channels, stairs, etc. requires flipping back and forth between different views.
 
 ## Atelier Series games
 
@@ -365,6 +371,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Factory components perform simple functions, but can be combined in interesting ways. "Crafting" functions are performed in-world in 3D space.
 * Often, space limitations are a factor, as products take up large volumes and can collide with each other, and the total build area is restricted.
 * 3D factory construction with total freedom of movement of the character allows for the full build volume to be used in interesting and creative ways.
+* Everything in the game is built on a 3D grid, which makes it easy to build.
 * Logic gates and controllable parts allow for creative builds in sandbox mode (e.g. cellular automata).
 * The game can be paused or slowed down to debug a factory. The factory can be reset at any time and as often as needed in order to fix or improve the design. The player has as much time as they need to think through a solution.
 
