@@ -355,6 +355,25 @@ The player is an artificial intelligence in charge of designing and building a m
 * No way to automate batch crafting of commonly used items.
 * Resource extraction must be performed manually. Farming exists and can produce any resource the player has gathered before, but it is extremely limited in scale and the obtained resources are random within a given category.
 
+## Infinifactory
+
+### What Works
+
+* Story-driven progression introduces new factory components slowly and ensures the player has a good working knowledge of them before unlocking another component.
+* Players are encouraged to optimize their designs for speed and/or area. However, progression is not gated on doing so; the only requirement is that the desired product be output in the desired quantity.
+* The game is visually pleasing to look at and the visual design fits the aesthetic and narrative (building factories on alien planets)
+* Factory components perform simple functions, but can be combined in interesting ways. "Crafting" functions are performed in-world in 3D space.
+* Often, space limitations are a factor, as products take up large volumes and can collide with each other, and the total build area is restricted.
+* 3D factory construction with total freedom of movement of the character allows for the full build volume to be used in interesting and creative ways.
+* Logic gates and controllable parts allow for creative builds in sandbox mode (e.g. cellular automata).
+
+### What Doesn't Work
+
+* The puzzles and end products are the same in every game. The player might come up with different solutions in different playthroughs, but the specific problems being solved are identical.
+* Level-based progression means that the player only has the opportunity to build small factories that make one or two things, instead of large planet-wide factories.
+* Factory blocks have zero cost and are available in unlimited supply with no restriction.
+* Exploiting gameplay mechanics has led to unintended puzzle solutions, such as scuzz blocks (factory blocks that become welded to input items in order to make them easier to manipulate, then destroyed at the end of the factory) and "giant rotating arms" (lines of factory blocks that allow for items to be moved very large distances across the factory in a single step, exploiting the fact that a rotator has infinite torque and can rotate an object of any dimensions exactly 90 degrees in a single step). These solutions were considered un-fun by the community because their use inherently means that a factory cannot run infinitely and is therefore not in the spirit of the game (since there is no way to get more factory blocks while the factory is running), and that GRA solutions are often far superior with less effort. This led to a schism in the leaderboards and community between GRA and no-GRA solutions because many clever solutions were displaced. Scuzz blocks were eventually removed from the game by the developers, but GRAs were deliberately left in place.
+
 # Terminology
 
 ## What is the device called which transfers items between machines / in and out of machines?
