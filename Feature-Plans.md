@@ -118,7 +118,7 @@ For power distribution, there are a few options:
   * For example, a smelter cannot perform circuit board assembly; a smelter is capable of smelting many different types of ore; a smelter is designated to perform one specific smelting "recipe" at a time.
 * Machines are able to receive items and fluids as inputs, and produce items and fluids as outputs.
 * Machines cannot receive items or fluids that are not part of the specific task / "recipe" they are assigned.
-  * A machine's recipe can be changed once it is set. If the machine's inputs contain items that do not correspond to the new recipe, they are marked to be cleaned up by robots. If the machine's inputs contain fluids that do not correspond to the new recipe, the remaining fluids are destroyed. The recipe change takes effect after the machine finishes its current operation. (This addresses the issue in games such as Factorio where changing a recipe while a machine is working causes the ingredients to be lost.)
+  * A machine's recipe can be changed once it is set. If the machine's inputs contain items that do not correspond to the new recipe, they are marked to be cleaned up by robots. If the machine's inputs contain fluids that do not correspond to the new recipe, the remaining fluids are destroyed. The recipe change takes effect after the machine finishes its current operation. Clearing the recipe has the same function, effectively changing the machine from a recipe to "no recipe". (This addresses the issue in games such as Factorio where changing a recipe while a machine is working causes the ingredients to be lost.)
   * If a machine is designated for deconstruction while it is operating, the deconstruction is paused until the current operation finishes. At that point, the machine will stop performing work and mark itself and its contents for deconstruction. (This addresses the issue in games such as Factorio where deconstructing/mining a machine while it is working causes the ingredients to be lost.)
   * A machine can be "emergency stopped", which immediately halts the work it is performing and clears its recipe, but destroys the ingredients in the process.
 * Some machines occupy more than one tile of space on the map.
@@ -127,6 +127,7 @@ For power distribution, there are a few options:
   * If a machine's efficiency drops below a certain threshold or stops working completely due to lack of maintenance, the player is informed via an alert.
   * For basic machines, all that is involved in maintenance is a robot going over to the machine and spending a small amount of time. No resources are needed. 
   * For advanced machines, performing maintenance may involve replacing parts. The old parts can be recycled in various ways.
+* Machines consume energy while they are operating. If a machine does not get enough energy, it will operate less efficiently (this could mean slower production or lower quality products).
 
 ### Graphics
 
