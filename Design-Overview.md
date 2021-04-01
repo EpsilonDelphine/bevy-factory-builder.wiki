@@ -315,7 +315,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Resource management is not an interesting problem to solve. Minions are available in infinite supply over time and are totally expendable.
 * In contrast to the base design, the world map plays and feels like an abstraction of a system that could be much richer and more complex.
 * Research and missions must be constantly micromanaged.
-* Cannot directly control minions. Cannot prioritize tasks ("capture these two agents, but capture the agent about to get away first").
+* Cannot directly control minions. Cannot prioritize tasks ("capture these two agents, but capture the agent about to get away first"). No insight into how minions choose tasks to perform and no way to set task preferences (scientists will spend time hauling body bags around the base instead of doing important research that only they can do). AI task scheduling can result in unintuitive "optimum" builds (have a single fire extinguisher no matter how big the base is because of the way the firefighting code works).
 * The automation aspect of the game is limited. For the most part, your lair runs itself, and operations such as research or mission coordination are done by your minions without meaningful player interaction.
 * Some aspects of the game, especially the first in the series, have not aged well due to crass humour and stereotyping.
 
@@ -332,6 +332,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * Caravans provide a sink for created goods and a way to get access to items or materials that are hard to produce.
 * Everything in the game is aligned to a 3D grid.
 * Modding is supported and the data files ("raws") of the game can be edited to tweak various gameplay aspects.
+* Task designations ("labours") allow for control over which dwarves can do which jobs (so that, for example, metalworkers are not hauling refuse around the fort instead of forging weapons and armour).
 
 ### What Doesn't Work
 
