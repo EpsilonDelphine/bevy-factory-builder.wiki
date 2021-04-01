@@ -348,7 +348,7 @@ The player is an artificial intelligence in charge of designing and building a m
 * The availability of important resources (wood, iron, coal) is unpredictable and not guaranteed in every location.
 * Some game mechanics (movement of fluids, temperature, large numbers of pets) are known to reduce game performance and players are encouraged to either not use these features or engage in workarounds to mitigate the performance drop.
 * In fortress mode, the player has a limited ability to interact with the ongoing narrative arcs in the world. A lot of the things your dwarves can do have limited practical value (such as writing books or composing songs). 
-* Dwarves have moods, relationships, and preferences, but these interactions and systems are only just barely exposed to the player. Understanding how to make dwarves personally satisfied requires lots of micromanagement, or else one-size-fits-all solutions like waterfalls in the dining room.
+* Dwarves have moods, relationships, and preferences, but these interactions and systems are only just barely exposed to the player. Understanding how to make dwarves personally satisfied requires lots of micromanagement, or else one-size-fits-all solutions like waterfalls in the dining room. Sometimes dwarves will do things that seem to serve no purpose except to waste time (why are all of my dwarves randomly throwing a party when they should be working?).
 * The third dimension is important in this game but the default view only shows a 2D slice. Understanding ramps, channels, stairs, etc. requires flipping back and forth between different views.
 * Modding may be limited to alteration of features that are already in the game as opposed to adding completely new systems. 
 
