@@ -252,7 +252,7 @@ The player is an artificial intelligence in charge of designing and building a m
   * Engine limitations such as chunkloading encourage the player to keep all of their important machines spatially local to where they spend the most time
   * There are often other ways to get large quantities of resources automatically or semi-automatically (e.g. Omnifactory's microminers and Deep Mob Learning, which provide 99% of the resources needed by a base in a permanently renewable fashion as soon as they are available, or any mod that provides "void mining" or "bedrock mining")
   * The player does not have the tools necessary to exploit these solutions, such as automated rail schedules or long-distance power transmission
-  * The player has strictly better solutions, such as instant resource teleportation across any distance and between dimensions (Tesseract spam in 1.7.10)
+  * The player has strictly better solutions, such as instant resource teleportation across any distance and between dimensions (Applied Energistics ME systems providing instant access to resources anywhere in a base over a single cable, Tesseract spam in 1.7.10)
 * Redstone contraptions are not easy to build or maintain. Often, compact redstone tools such as logic gates are not provided, forcing players to use lots of resources and space for simple logic circuits.
 * "Magic blocks", i.e. powerful machines that do everything, are the norm, although this is considered uninteresting. On the other hand, making a lot of different machines and moving resources around is not always easy.
 * Vanilla Minecraft does not play nicely with automation and large builds, significantly limiting the effective size of the player's base.
