@@ -129,6 +129,28 @@ For power distribution, there are a few options:
   * For advanced machines, performing maintenance may involve replacing parts. The old parts can be recycled in various ways.
 * Machines consume energy while they are operating. If a machine does not get enough energy, it will operate less efficiently (this could mean slower production or lower quality products).
 
+### Construction and Design
+* The player can designate the construction of machines, conveyors, power poles, etc. on the map in any visible region.
+* The player can designate blocked tiles to be cleared.
+* The player can designate the construction of walls, scaffolding, etc.
+* The player can use the keyboard and the mouse to make designations. The player can use either individually or both in combination.
+* All designations can be suspended, resumed, and cancelled. 
+* The player can plan multiple designations at a time in "Design Mode" without immediately making them active. This adds a sort of "transaction" feature to designations. The use case for this feature is planning large builds or designing blueprints.
+  * The player can enter Design Mode any time they can make designations.
+  * Any designations made in Design Mode are shown to the player as normal, but are not made active as tasks for robots to carry out.
+  * Once in Design Mode, the player can exit Design Mode and discard their changes (they are prompted to confirm this). This removes any designations they placed since entering Design Mode. 
+  * The player can also confirm their changes, which exits Design Mode and activates all designations made this way.
+  * The player can also save their designations as a blueprint. This does not exit Design Mode or make them active.
+* The player can pause or resume the game at any time. The player can make designations while the game is paused and while it is running.
+* The player can save existing groups of constructions as blueprints. Blueprints can be loaded and placed any number of times.
+  * All configurations of machines, etc. that are part of a blueprint are copied and transferred to any newly placed designation.
+  * Blueprints can be flipped and rotated freely in the XY plane. The Z axis is more difficult to deal with because conveyor belts cannot point along this axis, so some configurations would not be legal.
+  * If a blueprint cannot be placed, the problem area is highlighted and a descriptive error message is shown to the player. The message must tell the player why the blueprint cannot be placed and where the problem is. This is important because the error could be on another Z-level that is not visible to the player when they try to place it.
+    * What this also means is that the player must be able to indicate where they want to place a blueprint, keep it there, and look around the map freely without moving that placement -- even if that location is illegal for actually making the designations.
+    * This also means that the player must have the ability to "nudge" a blueprint by a unit amount in any direction.
+* 
+
+
 ### Graphics
 
 * Simple 2D sprites. The game shows a 2D slice of the 3D world.
