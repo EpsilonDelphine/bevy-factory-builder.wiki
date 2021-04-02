@@ -1,0 +1,3 @@
+* VSCode doesn't want to seem to build/run projects with `--features bevy/dynamic` due to missing dynamic libraries.
+* Combining run criteria seems like something I want (fixed timestep + state check). I'm putting the state check into the system for now.
+* Buttons are complicated. The button example doesn't show me how to work with button events (i.e. fire off an event depending on which button was pressed), just changing the colour/text of a button. I would love to see a working example with handling button events (e.g. a very simple "Main Menu / In Game / Paused" demo). This would also be a compelling demo of the state system and state transitions.
