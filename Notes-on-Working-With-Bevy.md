@@ -4,3 +4,4 @@
 * The ECS is fantastic so far. I really like being able to add a plain Rust function as a system. I've worked with Specs and the amount of boilerplate needed there to do everything (register component types, set up systems, work with storages) is a lot to deal with.
 * The plugin system and structure is extremely good and super intuitive and useful for modularizing code. Within a couple of minutes of writing a basic UI button system and event handler, I immediately recognized that this should go into a `UIPlugin` and was able to refactor into one very quickly.
 * I had to add a launch override to get the executable to find my assets folder: `"env": "CARGO_MANIFEST_DIR": "${workspaceFolder}"}`
+* The Bevy UI example is very difficult for me to understand because of the multiple layers of nested `with_children` spawns. The comments aren't enough for me to understand what kind of UI this is building.
