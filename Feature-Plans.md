@@ -152,6 +152,14 @@ For power distribution, there are a few options:
     * This also means that the player must have the ability to "nudge" a blueprint by a unit amount in any direction.
 
 ### Recipes
+* Recipes have all of the following properties:
+  * One or more inputs, which can be items and/or fluids.
+  * One or more outputs, which can be items and/or fluids.
+  * One or more "process types", which define what machines/robots can perform this recipe.
+  * A base time taken to carry out this recipe.
+* Recipe outputs can be probabilistic. This can be defined in one of two ways:
+  * Outputs can be specified as a mutually exclusive weighted choice (for example, processing uranium could give either a unit of U-238 (weight 993) or U-235 (weight 7) but never both)
+  * Outputs can be specified as independent probabilities (for example, making an iron stick from an iron plate could have a 50% change of giving a recyclable waste product like "iron scrap")
 * The player can access a "Recipe Explorer" database that allows players to search for recipes that produce a specific item/fluid and recipes that use a specific item/fluid. 
   * Since a mod will absolutely add this, just as mods have added this for Factorio and Minecraft, this should just be a first-class feature.
   * The recipe view should show every important aspect of a recipe (how long it takes to make, what kinds of machines can perform it, etc.)
