@@ -160,10 +160,11 @@ For power distribution, there are a few options:
 * Recipe outputs can be probabilistic. This can be defined in one of two ways:
   * Outputs can be specified as a mutually exclusive weighted choice (for example, processing uranium could give either a unit of U-238 (weight 993) or U-235 (weight 7) but never both)
   * Outputs can be specified as independent probabilities (for example, making an iron stick from an iron plate could have a 50% change of giving a recyclable waste product like "iron scrap")
-* The player can access a "Recipe Explorer" database that allows players to search for recipes that produce a specific item/fluid and recipes that use a specific item/fluid. 
+* The player can access a "Recipe Explorer" view that allows players to search for recipes that produce a specific item/fluid and recipes that use a specific item/fluid. 
   * Since a mod will absolutely add this, just as mods have added this for Factorio and Minecraft, this should just be a first-class feature.
   * The recipe view should show every important aspect of a recipe (how long it takes to make, what kinds of machines can perform it, etc.)
-  *
+  * The recipe view allows the player to click on ingredients/products in turn and see how those are produced/used, etc.
+  * The player can search for a recipe with text by name, ingredient, or product.
 
 ### Graphics
 
