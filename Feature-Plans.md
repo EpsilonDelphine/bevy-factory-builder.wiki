@@ -131,6 +131,7 @@ For power distribution, there are a few options:
 * Machines consume energy while they are operating. If a machine does not get enough energy, it will operate less efficiently (this could mean slower production or lower quality products).
 
 ### Construction and Design
+
 * The player can designate the construction of machines, conveyors, power poles, etc. on the map in any visible region.
 * The player can designate blocked tiles to be cleared.
 * The player can designate the construction of walls, scaffolding, etc.
@@ -149,8 +150,12 @@ For power distribution, there are a few options:
   * If a blueprint cannot be placed, the problem area is highlighted and a descriptive error message is shown to the player. The message must tell the player why the blueprint cannot be placed and where the problem is. This is important because the error could be on another Z-level that is not visible to the player when they try to place it.
     * What this also means is that the player must be able to indicate where they want to place a blueprint, keep it there, and look around the map freely without moving that placement -- even if that location is illegal for actually making the designations.
     * This also means that the player must have the ability to "nudge" a blueprint by a unit amount in any direction.
-* 
 
+### Recipes
+* The player can access a "Recipe Explorer" database that allows players to search for recipes that produce a specific item/fluid and recipes that use a specific item/fluid. 
+  * Since a mod will absolutely add this, just as mods have added this for Factorio and Minecraft, this should just be a first-class feature.
+  * The recipe view should show every important aspect of a recipe (how long it takes to make, what kinds of machines can perform it, etc.)
+  *
 
 ### Graphics
 
